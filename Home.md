@@ -25,7 +25,7 @@ Thank you for considering contributing to the ACC45DAYSOFCODE-2023 repository! W
 You can also include your proper code credits at the end of your solution:
 
 For C++, JavaScript, and Golang:
-```cpp
+```js
 /**********************************************************
  * @INFO
  * Code by [Your Name]
