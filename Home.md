@@ -15,7 +15,7 @@ Thank you for considering contributing to the ACC45DAYSOFCODE-2023 repository! W
 3. **Solving a Problem**: Follow these steps to contribute your solution:
    - Hover your mouse over the problem's filename (e.g., `11_minimum_operations_description_Intermediate.js`).
    - Hold `Ctrl` and click on the filename to create a file in the specific folder.
-   - Write your code and replace the existing code credits in the solution.
+   - Write your code and you can includes code credits in the solution.
    - Save the file.
 
 4. **Creating a Pull Request**: Once you've solved the problem, create a pull request (PR) to this repository. We'll review your submission.
