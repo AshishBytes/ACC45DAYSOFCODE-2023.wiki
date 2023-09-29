@@ -22,7 +22,7 @@ Thank you for considering contributing to the ACC45DAYSOFCODE-2023 repository! W
 
 ### Code Credits
 
-Please include proper code credits at the end of your solution:
+You can also include your proper code credits at the end of your solution:
 
 For C++, JavaScript, and Golang:
 ```cpp
