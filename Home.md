@@ -1,4 +1,4 @@
-# Contributing Guidelines to ACC45DAYSOFCODE-2023
+# Contributing Guidelines for ACC45DAYSOFCODE-2023
 
 Thank you for considering contributing to the ACC45DAYSOFCODE-2023 repository! We welcome your contributions to help us tackle the unsolved coding problems and make this challenge even more exciting.
 
@@ -6,11 +6,8 @@ Thank you for considering contributing to the ACC45DAYSOFCODE-2023 repository! W
 
 1. **Fork this Repository**: Click the "Fork" button at the top right corner of this repository to create your own copy.
 
-2. **Choose a Problem**: Browse through the list of unsolved problems marked as:
-   - ❌ C++
-   - ❌ Python
-   - ❌ JavaScript
-   - ❌ Golang
+2. **Choose a Problem**: Browse through the progress table of unsolved problems marked as:
+   - ❌ "Not Attempted" in the "Status" column and select one that aligns with your current level:
 
 3. **Solving a Problem**: Follow these steps to contribute your solution:
    - Hover your mouse over the problem's filename (e.g., `11_minimum_operations_description_Intermediate.js`).
@@ -22,7 +19,7 @@ Thank you for considering contributing to the ACC45DAYSOFCODE-2023 repository! W
 
 ### Code Credits
 
-You can also include your proper [code credits](#code-credits) at the end of your solution:
+You can also include your proper code credits at the end of your solution:
 
 For C++, JavaScript, and Golang:
 ```js
@@ -62,5 +59,6 @@ For Python:
 
 We'll review your contributions to ensure they are in the proper format. If necessary, we may provide feedback and request changes. Once your contribution meets our guidelines, we'll merge it into the repository.
 
+If you don't have a [GitHub account](https://github.com/join), make one!
 Let's work together to solve these coding challenges and improve our skills!
-
+Feel free to fork this repository, create your solutions, and submit pull requests. Happy coding!
