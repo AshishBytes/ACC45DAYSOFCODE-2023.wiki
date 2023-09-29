@@ -1,4 +1,4 @@
-## Contributing to ACC45DAYSOFCODE-2023
+# Contributing Guidelines to ACC45DAYSOFCODE-2023
 
 Thank you for considering contributing to the ACC45DAYSOFCODE-2023 repository! We welcome your contributions to help us tackle the unsolved coding problems and make this challenge even more exciting.
 
@@ -15,14 +15,14 @@ Thank you for considering contributing to the ACC45DAYSOFCODE-2023 repository! W
 3. **Solving a Problem**: Follow these steps to contribute your solution:
    - Hover your mouse over the problem's filename (e.g., `11_minimum_operations_description_Intermediate.js`).
    - Hold `Ctrl` and click on the filename to create a file in the specific folder.
-   - Write your code and you can includes code credits in the solution.
+   - Write your code and you can include code credits in the solution.
    - Save the file.
 
 4. **Creating a Pull Request**: Once you've solved the problem, create a pull request (PR) to this repository. We'll review your submission.
 
 ### Code Credits
 
-You can also include your proper code credits at the end of your solution:
+You can also include your proper [code credits](#code-credits) at the end of your solution:
 
 For C++, JavaScript, and Golang:
 ```js
